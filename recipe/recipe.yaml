@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.0"
+  version: "2.2.0"
 
 package:
   name: simple-build-dgcode
@@ -10,10 +10,10 @@ package:
 source:
   url: https://pypi.org/packages/source/s/simple-build-dgcode/simple_build_dgcode-${{ version }}.tar.gz
   #NB: get sha256 from https://pypi.org/project/simple-build-dgcode/#files
-  sha256: 82d640004617c67f8cf7916730f0262c6e54832c49c3e2b9cb377d4f23910941
+  sha256: 51408e84054bcb2e0ccf2a370ab78ad9ab5578f132e21ab0f8397eff71b699f0
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: python -m pip install --no-deps -vv .
   python:
